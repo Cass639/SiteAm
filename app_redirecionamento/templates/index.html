@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM Builds</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="{% static 'images/logo.png' %}" alt="Logo da loja">
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Cupons</a></li>
+                <li><a href="#">Mais vendidos</a></li>
+                <li><a href="#">Componentes</a></li>
+                <li><a href="#">PC Gamer</a></li>
+                <li><a href="#">Periféricos</a></li>
+                <li><a href="#">Computadores</a></li>
+                <li><a href="#">Promoções</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Pesquisar...">
+            <button>Buscar</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="banner">
+            <div class="banner-text">
+                <h1>Monte seu PC com os melhores preços!</h1>
+                <p>Escolha as peças e nós montamos para você.</p>
+                <a href="#" class="btn-montar-pc">MONTE SEU PC</a>
+            </div>
+        </section>
+
+        <section class="components-section">
+            <h2>Componentes</h2>
+            <div class="components-grid">
+                <a href="/processadores" class="component-item">
+                    <img src="{% static 'images/cpu.png' %}" alt="Processador">
+                    <span>Processadores</span>
+                </a>
+                <a href="/placas-de-video" class="component-item">
+                    <img src="{% static 'images/gpu.png' %}" alt="Placa de Vídeo">
+                    <span>Placas de Vídeo</span>
+                </a>
+                <a href="/placas-mae" class="component-item">
+                    <img src="{% static 'images/motherboard.png' %}" alt="Placa Mãe">
+                    <span>Placas Mãe</span>
+                </a>
+                <a href="/memorias-ram" class="component-item">
+                    <img src="{% static 'images/ram.png' %}" alt="Memória RAM">
+                    <span>Memórias RAM</span>
+                </a>
+                <a href="/armazenamento" class="component-item">
+                    <img src="{% static 'images/storage.png' %}" alt="Armazenamento">
+                    <span>Armazenamento</span>
+                </a>
+                <a href="/gabinetes" class="component-item">
+                    <img src="{% static 'images/case.png' %}" alt="Gabinete">
+                    <span>Gabinetes</span>
+                </a>
+                <a href="/fontes" class="component-item">
+                    <img src="{% static 'images/psu.png' %}" alt="Fonte de Alimentação">
+                    <span>Fontes</span>
+                </a>
+                <a href="/coolers" class="component-item">
+                    <img src="{% static 'images/cooler.png' %}" alt="Cooler">
+                    <span>Coolers</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="products-section new-products">
+            <h2>NOVAS PROMOÇÕES</h2>
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="{% static 'images/headset.jpg' %}" alt="Headset Gamer">
+                    <h3>Headset Gamer Pro</h3>
+                    <p class="price">R$ 180,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/notebook.jpg' %}" alt="Notebook Gamer">
+                    <h3>Notebook Gamer Pro</h3>
+                    <p class="price">R$ 1.599,00</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/pc-montado.jpg' %}" alt="PC Montado">
+                    <h3>PC Gamer Completo</h3>
+                    <p class="price">R$ 899,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/monitor.jpg' %}" alt="Monitor">
+                    <h3>Monitor 144hz</h3>
+                    <p class="price">R$ 1.999,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/laptop.jpg' %}" alt="Notebook Gamer">
+                    <h3>Notebook Gamer Pro</h3>
+                    <p class="price">R$ 899,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                </div>
+        </section>
+
+        <section class="products-section most-accessed">
+            <h2>MAIS ACESSADOS</h2>
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="{% static 'images/pc-montado-2.jpg' %}" alt="PC Montado">
+                    <h3>PC Gamer</h3>
+                    <p class="price">R$ 2.719,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/microfone.jpg' %}" alt="Microfone">
+                    <h3>Microfone Gamer</h3>
+                    <p class="price">R$ 280,00</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/gabinete.jpg' %}" alt="Gabinete">
+                    <h3>Gabinete RGB</h3>
+                    <p class="price">R$ 3.899,00</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/headset-2.jpg' %}" alt="Headset">
+                    <h3>Headset com Microfone</h3>
+                    <p class="price">R$ 160,55</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/webcam.jpg' %}" alt="Webcam">
+                    <h3>Webcam HD</h3>
+                    <p class="price">R$ 159,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                </div>
+        </section>
+
+        <section class="products-section sponsored">
+            <h2>PATROCINADOS</h2>
+            <div class="product-grid">
+                <div class="product-item">
+                    <img src="{% static 'images/pc-montado-3.jpg' %}" alt="PC Montado">
+                    <h3>PC Gamer</h3>
+                    <p class="price">R$ 2.719,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/microfone-2.jpg' %}" alt="Microfone">
+                    <h3>Microfone Gamer</h3>
+                    <p class="price">R$ 280,00</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/gabinete-2.jpg' %}" alt="Gabinete">
+                    <h3>Gabinete RGB</h3>
+                    <p class="price">R$ 3.659,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/headset-3.jpg' %}" alt="Headset">
+                    <h3>Headset com Microfone</h3>
+                    <p class="price">R$ 160,55</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                <div class="product-item">
+                    <img src="{% static 'images/webcam-2.jpg' %}" alt="Webcam">
+                    <h3>Webcam HD</h3>
+                    <p class="price">R$ 159,99</p>
+                    <a href="#" class="btn-redirect">Redirecionar</a>
+                </div>
+                </div>
+        </section>
+
+        <section class="products-section pre-built-pcs">
+            <h2>PCS MONTADOS</h2>
+            <div class="product-grid">
+                <div class
